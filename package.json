@@ -1,0 +1,66 @@
+{
+  "name": "pramods-modern-blog",
+  "version": "1.0.0",
+  "description": "A professional, feature-rich blog application built with Next.js, Redux Toolkit, Redux Saga, and Tailwind CSS by Pramod Kumar",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "keywords": [
+    "nextjs",
+    "react",
+    "blog",
+    "redux",
+    "tailwindcss",
+    "pramod-kumar",
+    "modern-web",
+    "content-management"
+  ],
+  "author": {
+    "name": "Pramod Kumar",
+    "email": "Pramod.kuntal@example.com",
+    "url": "https://www.linkedin.com/in/pramod-kumar-b692462a8/"
+  },
+  "contributors": [
+    {
+      "name": "Pramod Kumar",
+      "email": "pramod.kumar@example.com",
+      "url": "https://github.com/Pramodkumar9012"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Pramodkumar9012/nextjs-blog.git",
+    "directory": "my-nextjs-blog"
+  },
+  "homepage": "https://github.com/Pramodkumar9012/nextjs-blog#readme",
+  "bugs": {
+    "url": "https://github.com/Pramodkumar9012/nextjs-blog/issues"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "next": "14.0.4",
+    "react": "^18",
+    "react-dom": "^18",
+    "redux": "^4.2.1",
+    "redux-saga": "^1.2.3",
+    "@reduxjs/toolkit": "^1.9.7"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.0.1",
+    "eslint": "^8",
+    "eslint-config-next": "14.0.4",
+    "postcss": "^8",
+    "tailwindcss": "^3.3.0"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
